@@ -1,0 +1,3 @@
+#!/data/data/com.termux/files/usr/bin/bash
+export LEDGER_FILE=~/.local/share/vlmtools/.hledger.journal
+hledger-ui --theme terminal
