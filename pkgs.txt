@@ -13,6 +13,7 @@ diffutils
 dos2unix
 dpkg
 ed
+emacs
 file
 findutils
 fish
@@ -23,8 +24,8 @@ git
 gnugo
 gpgv
 grep
-hledger-ui
 hledger
+hledger-ui
 inetutils
 krb5
 ldns
@@ -50,8 +51,8 @@ libgnutls
 libgpg-error
 libiconv
 libicu
-libidn2
 libidn
+libidn2
 libinih
 liblz4
 liblzma
@@ -66,8 +67,8 @@ libnpth
 libpopt
 libresolv-wrapper
 libsmartcols
-libsqlite-tcl
 libsqlite
+libsqlite-tcl
 libssh2
 libunbound
 libunibilium
@@ -77,8 +78,8 @@ libuv
 libvterm
 libxml2
 libxslt
-lua51-lpeg
 lua51
+lua51-lpeg
 luajit
 luv
 lynx
@@ -86,14 +87,14 @@ m4
 make
 mandoc
 nano
-ncurses-utils
 ncurses
+ncurses-utils
 neovim
 net-tools
-openssh-sftp-server
 openssh
-openssl-tool
+openssh-sftp-server
 openssl
+openssl-tool
 patch
 pcre2
 peaclock
@@ -117,6 +118,7 @@ termux-keyring
 termux-licenses
 termux-tools
 tmux
+tree-sitter
 tree-sitter-bash
 tree-sitter-c
 tree-sitter-css
@@ -139,7 +141,6 @@ tree-sitter-vim
 tree-sitter-vimdoc
 tree-sitter-xml
 tree-sitter-yaml
-tree-sitter
 tsu
 unzip
 utf8proc

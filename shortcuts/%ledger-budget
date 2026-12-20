@@ -1,0 +1,3 @@
+#!/data/data/com.termux/files/usr/bin/bash
+LEDGER_FILE="~/.local/share/vlmtools/.hledger.journal" hledger balance --budget M
+read
